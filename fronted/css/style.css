@@ -1,0 +1,68 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /*sirve para que use todo la altura visible de la pantalla*/
+    background-color:thistle;
+}
+.tarjeta{
+    background-color: bisque;
+    padding: 32px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}
+input{
+    display: block;/*cada input ocupa su propia linea*/
+    margin-bottom: 12px;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+button{
+    width: 100%;
+    padding: 10px;
+    background-color: beige;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.Dashboard{
+    padding: 32px;
+    border-radius: 12px;
+    gap: 12px;
+    display: flex;
+    align-items:center;
+    flex-direction: column;
+    background-color: bisque;
+    
+}
+.oculto{
+    display: none;/*sirve para ocultar un elemento el cual le pasemos la class oculto*/
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: antiquewhite;
+    border-radius: 12px;
+}
+th  ,td {
+    text-align: center;
+    border: 2px solid #1f1d1d; /*lineas entre filas y columnas*/
+}
+thead{
+    background-color: antiquewhite;
+    color: rgb(21, 133, 219);
+}
+
+tbody tr:hover{
+    background-color: rgba(214, 212, 60, 0.622);
+}
+button{
+    padding: 8px 12px;
+    border-radius: 12px;
+    cursor:pointer;
+    border: none;
+}
+#listaTareas {
+    padding: 12px;
+}

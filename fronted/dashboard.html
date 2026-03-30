@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div>
+    <div class="Dashboard">
+    <header>
+    <h1>Dashboard</h1>
+    <button id="btnLogout" type="button">Cerrar Sesion</button>
+    </header>
+    <div class="AgregarTareas">
+        <input id="inputTarea" type="text" placeholder="Ingrese titulo"></input>
+        <input id="inputDescripcion" type="text" placeholder="Ingrese descripcion"></input>
+        <button id="btnAgregar" type="button" >Agregar Tarea</button>
+    </div>
+    </div>
+    <div id="listaTareas">
+        <table>
+            <thead><!-- contiene los titulos de la columnas -->
+            <tr> <!-- fila tabla -->
+                <th>Id</th>
+                <th>Titulo</th><!-- Titulo de la celda -->
+                <th>Descripcion</th>
+                <th>Estado</th>
+                <th>Cambiar Estado</th>
+                <th>Acciones</th>
+            </tr>
+            </thead>
+            <tbody id="cuerpoTabla"> <!-- contiene los datos reales  -->
+            </tbody>
+        </table>
+    </div>
+    <script src="./js/tasks.js"></script>
+</body>
+</html>

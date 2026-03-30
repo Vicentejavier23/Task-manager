@@ -1,0 +1,15 @@
+# Dependencias
+node_modules/
+
+# Base de datos — datos privados
+backend/database.db
+
+# Variables de entorno — contiene claves secretas
+backend/.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+backend/reset-db.js
+backend/ver-datos.js
